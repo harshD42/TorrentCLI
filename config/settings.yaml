@@ -1,0 +1,44 @@
+# Torrent CLI Configuration
+
+# Browser Settings
+browser:
+  headless: true
+  timeout: 30000
+  user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  
+# Cache Settings
+cache:
+  enabled: true
+  ttl: 3600  # 1 hour in seconds
+  max_size: 100  # MB
+
+# Search Settings
+search:
+  default_limit: 20
+  max_limit: 100
+  request_delay: 2  # seconds between requests
+  
+# Output Settings
+output:
+  default_format: "table"  # table, json, csv, magnet
+  color_enabled: true
+  
+# Torrent Client Settings
+torrent_client:
+  default: "magnet"  # magnet, transmission, qbittorrent
+  transmission:
+    host: "localhost"
+    port: 9091
+    username: ""
+    password: ""
+  qbittorrent:
+    host: "localhost"
+    port: 8080
+    username: "admin"
+    password: "adminadmin"
+
+# Enabled Sites
+sites:
+  - piratebay
+  - 1337x
+  - yts
